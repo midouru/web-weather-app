@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app" role="application" aria-label="Simple weather app">
+    <header>
+      <h1>Weather • Simple</h1>
+      <div class="controls">
+        <input id="q" type="search" placeholder="Enter city (e.g. Tokyo)" aria-label="city name" />
+        <button id="search">Search</button>
+      </div>
+    </header>
+
+    <div id="status" class="small" style="margin-top:10px"></div>
+
+    <div class="main">
+      <section class="card" id="current">
+        <div id="location" class="small">—</div>
+        <div id="temp" class="big-temp">—</div>
+        <div id="desc" class="small">—</div>
+
+        <div style="margin-top:12px" class="meta">
+          <div class="meta-item">Wind: <span id="wind">—</span></div>
+          <div class="meta-item">Pressure: <span id="pressure">—</span></div>
+          <div class="meta-item">UTC Time: <span id="time">—</span></div>
+        </div>
+      </section>
+
+      <section class="card" id="forecast">
+        <h3 style="margin-top:0">Today (hourly snapshot)</h3>
+        <div id="hourly" class="small">—</div>
+      </section>
+    </div>
+
+    <div class="footer">Tip: uses Open-Meteo (no API key). Last searched city stored locally.</div>
+  </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
